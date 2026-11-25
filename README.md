@@ -11,6 +11,8 @@ Eng so‘nggi versiya: **[Releases](https://github.com/murodillo-ismailov/beat-a
 
 Qaysi Mac ekanini bilish: Apple menyusi → **Bu Mac haqida** → Chip / Processor.
 
+0.1.0 o‘rnatganlar eng so‘nggi DMG ni bir marta qo‘lda o‘rnatadi. Shundan so‘ng keyingi versiyalar ilova ichida avtomatik yangilanadi.
+
 ## O‘rnatish
 
 1. DMG ni oching va **Beat & Bayt** ni Applications jildiga sudrab qo‘ying.
